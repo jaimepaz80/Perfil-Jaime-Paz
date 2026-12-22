@@ -97,7 +97,7 @@
         </nav>
 
         <div class="flex items-center gap-2.5">
-          <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20gratuita%20para%20un%20proyecto%20acu%C3%ADcola." target="_blank" rel="noopener noreferrer"
+          <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20para%20un%20proyecto%20acu%C3%ADcola." target="_blank" rel="noopener noreferrer"
              class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-reef hover:bg-teal-500 text-white text-sm font-semibold shadow-sm transition-colors">
             <i data-lucide="message-circle" class="w-4 h-4"></i>
             <span>WhatsApp</span>
@@ -118,7 +118,7 @@
       <a href="#libros" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-100 hover:bg-white/10">Libros y Publicaciones</a>
       <a href="#recursos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-100 hover:bg-white/10">Recursos Técnicos</a>
       <a href="#contacto" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-100 hover:bg-white/10">Contacto</a>
-      <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20gratuita%20para%20un%20proyecto%20acu%C3%ADcola." target="_blank" rel="noopener noreferrer"
+      <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20para%20un%20proyecto%20acu%C3%ADcola." target="_blank" rel="noopener noreferrer"
          class="mt-2 flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-reef text-white text-sm font-semibold">
         <i data-lucide="message-circle" class="w-4 h-4"></i>
         <span>Evaluación por WhatsApp</span>
@@ -150,10 +150,10 @@
           </p>
 
           <div class="flex flex-col sm:flex-row gap-3.5 mb-12">
-            <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20gratuita%20para%20mi%20proyecto%20de%20camaronera." target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20para%20mi%20proyecto%20de%20camaronera." target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-reef hover:bg-teal-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-teal-950/30 transition-all">
               <i data-lucide="message-circle" class="w-5 h-5"></i>
-              <span>Evaluación preliminar gratuita</span>
+              <span>Solicitar evaluación preliminar</span>
             </a>
             <a href="#contacto"
                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm sm:text-base backdrop-blur-sm transition-all">
@@ -277,7 +277,7 @@
         <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-abyss rounded-2xl p-6 sm:p-8 text-white">
           <div>
             <h3 class="text-lg sm:text-xl font-bold">¿Planea construir o rehabilitar una granja camaronera?</h3>
-            <p class="text-sm text-slate-300 mt-1">Comparta la ubicación y hectáreas estimadas para recibir una evaluación preliminar sin costo.</p>
+            <p class="text-sm text-slate-300 mt-1">Comparta la ubicación y hectáreas estimadas para recibir una evaluación preliminar de su proyecto.</p>
           </div>
           <a href="#contacto" class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-reef hover:bg-teal-500 text-white text-sm font-semibold transition-colors">
             <span>Cotizar mi proyecto</span>
@@ -498,4 +498,440 @@
           <div class="relative w-full sm:w-64">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
             <input id="book-search" type="search" placeholder="Buscar título o ISBN..."
-                   class="w-full pl-9 pr-3 py-2 rounded-lg border border-slate-300 text-sm
+                   class="w-full pl-9 pr-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef" />
+          </div>
+        </div>
+
+        <!-- Books Grid -->
+        <div id="books-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        <p id="books-empty" class="hidden text-center text-slate-500 py-10 text-sm">No se encontraron libros que coincidan con la búsqueda.</p>
+      </div>
+    </section>
+
+    <!-- RECURSOS TÉCNICOS & CHECKLIST -->
+    <section id="recursos" class="py-20 sm:py-24 bg-mist">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10">
+          <!-- YouTube Technical Library -->
+          <div class="lg:col-span-7">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-reef mb-3">Recursos Técnicos</span>
+            <h2 class="text-3xl font-extrabold text-abyss tracking-tight mb-3">Tutoriales y ponencias en video</h2>
+            <p class="text-slate-600 text-sm sm:text-base mb-6">
+              Selección verificada de materiales divulgativos disponibles en el canal oficial <strong>@proyectosacuicultura</strong>.
+            </p>
+            <div class="space-y-3" id="videos-list"></div>
+          </div>
+
+          <!-- Interactive Prefeasibility Checklist -->
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-7 h-full flex flex-col">
+              <div class="flex items-center justify-between gap-3 mb-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-reef">Herramienta Interactiva</span>
+                <span id="checklist-pct" class="text-sm font-extrabold text-marine">0%</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-abyss mb-2">Checklist de prefactibilidad</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mb-4">
+                Verifique qué datos básicos tiene listos antes de iniciar el diseño de su camaronera:
+              </p>
+
+              <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden mb-5">
+                <div id="checklist-bar" class="h-full bg-gradient-to-r from-marine to-reef transition-all duration-300" style="width: 0%"></div>
+              </div>
+
+              <div id="checklist-items" class="space-y-2.5 text-sm mb-6 flex-1"></div>
+
+              <button id="send-checklist-btn" type="button"
+                      class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-abyss hover:bg-marine text-white text-sm font-semibold transition-colors">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Enviar diagnóstico por WhatsApp</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-20 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-reef mb-3">Contacto Directo</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-abyss tracking-tight mb-4">
+              Solicite su evaluación preliminar
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed mb-8">
+              Complete el resumen técnico de su proyecto y podrá enviarlo directamente por WhatsApp o copiar la ficha para adjuntarla a su correo.
+            </p>
+
+            <div class="space-y-4">
+              <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20conversar%20sobre%20un%20proyecto%20acu%C3%ADcola." target="_blank" rel="noopener noreferrer"
+                 class="flex items-center gap-4 p-4 rounded-2xl border border-slate-200 hover:border-reef transition-colors bg-mist/60">
+                <div class="w-11 h-11 rounded-xl bg-reef text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">WhatsApp directo</div>
+                  <div class="font-bold text-abyss text-base">+58 412-1043327</div>
+                </div>
+              </a>
+
+              <a href="https://www.youtube.com/@proyectosacuicultura" target="_blank" rel="noopener noreferrer"
+                 class="flex items-center gap-4 p-4 rounded-2xl border border-slate-200 hover:border-marine transition-colors bg-mist/60">
+                <div class="w-11 h-11 rounded-xl bg-marine text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="youtube" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">YouTube oficial</div>
+                  <div class="font-bold text-abyss text-base">@proyectosacuicultura</div>
+                </div>
+              </a>
+
+              <div class="p-4 rounded-2xl border border-slate-200 bg-white text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <strong class="text-abyss block mb-1">Cobertura de consultoría</strong>
+                Atención presencial en Venezuela y asesoría técnica remota para proyectos en Ecuador, Colombia, México, Centroamérica y el Caribe.
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="quote-form" class="bg-mist/70 rounded-2xl border border-slate-200 p-6 sm:p-8 space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="f-name" class="block text-sm font-semibold text-abyss mb-1.5">Nombre completo *</label>
+                  <input id="f-name" type="text" required placeholder="Ej. Carlos Mendoza"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef" />
+                </div>
+                <div>
+                  <label for="f-location" class="block text-sm font-semibold text-abyss mb-1.5">País / Estado o municipio *</label>
+                  <input id="f-location" type="text" required placeholder="Ej. Zulia, Venezuela / Guayas, Ecuador"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="f-area" class="block text-sm font-semibold text-abyss mb-1.5">Superficie o volumen estimado</label>
+                  <input id="f-area" type="text" placeholder="Ej. 15 hectáreas / 500 m³"
+                         class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef" />
+                </div>
+                <div>
+                  <label for="f-system" class="block text-sm font-semibold text-abyss mb-1.5">Especie / Sistema de interés</label>
+                  <select id="f-system" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef">
+                    <option value="Camarón Vannamei en piscinas en tierra">Camarón Vannamei en piscinas en tierra</option>
+                    <option value="Sistema de recirculación cerrada (RAS)">Sistema de recirculación cerrada (RAS)</option>
+                    <option value="Sistema Biofloc">Sistema Biofloc</option>
+                    <option value="Tilapia / Cachama / Coporo">Tilapia / Cachama / Coporo</option>
+                    <option value="Calidad de agua y balance iónico">Calidad de agua y balance iónico</option>
+                    <option value="Rehabilitación o diagnóstico de granja activa">Rehabilitación o diagnóstico de granja activa</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="f-stage" class="block text-sm font-semibold text-abyss mb-1.5">Etapa actual del proyecto</label>
+                <select id="f-stage" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef">
+                  <option value="Evaluación de terreno / idea inicial">Evaluación de terreno / idea inicial</option>
+                  <option value="Diseño hidráulico y topografía">Diseño hidráulico y topografía</option>
+                  <option value="Dimensionamiento de aireación y equipos">Dimensionamiento de aireación y equipos</option>
+                  <option value="Construcción / supervisión de obra">Construcción / supervisión de obra</option>
+                  <option value="Granja activa buscando optimización">Granja activa buscando optimización</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="f-msg" class="block text-sm font-semibold text-abyss mb-1.5">Detalles adicionales</label>
+                <textarea id="f-msg" rows="3" placeholder="Indique si ya cuenta con levantamiento topográfico, análisis de agua o metas de producción..."
+                          class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-reef/40 focus:border-reef"></textarea>
+              </div>
+
+              <button type="submit"
+                      class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-reef hover:bg-teal-500 text-white font-semibold text-sm sm:text-base shadow-sm transition-colors">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Generar solicitud para WhatsApp</span>
+              </button>
+
+              <!-- Form Output Summary -->
+              <div id="quote-result" class="hidden rounded-xl bg-white border border-teal-200 p-5 space-y-3">
+                <div class="flex items-center gap-2 text-reef font-bold text-sm">
+                  <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                  <span>Solicitud lista para enviar</span>
+                </div>
+                <pre id="quote-preview" class="whitespace-pre-wrap text-xs text-slate-700 bg-slate-50 rounded-lg p-3 border border-slate-200 font-sans leading-relaxed"></pre>
+                <div class="flex flex-wrap gap-2.5">
+                  <a id="quote-wa-link" href="#" target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-reef hover:bg-teal-500 text-white text-xs sm:text-sm font-semibold transition-colors">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Abrir en WhatsApp (+58 412-1043327)</span>
+                  </a>
+                  <button id="copy-quote-btn" type="button"
+                          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-slate-300 hover:bg-slate-50 text-abyss text-xs sm:text-sm font-semibold transition-colors">
+                    <i data-lucide="copy" class="w-4 h-4"></i>
+                    <span>Copiar texto</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-abyss text-slate-300 py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 border-b border-white/10">
+        <div class="max-w-md">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-lagoon to-marine flex items-center justify-center text-white">
+              <i data-lucide="waves" class="w-4 h-4"></i>
+            </div>
+            <span class="text-white font-bold text-base">Jaime Ulises Paz López</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            Acuicultor, topógrafo y consultor independiente especializado en diseño de camaroneras (<em>Litopenaeus vannamei</em>), sistemas RAS, biofloc, aireación y calidad de agua.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+          <a href="#metodologia" class="hover:text-white transition-colors">Metodología</a>
+          <a href="#trayectoria" class="hover:text-white transition-colors">Trayectoria</a>
+          <a href="#libros" class="hover:text-white transition-colors">Libros</a>
+          <a href="#recursos" class="hover:text-white transition-colors">Recursos</a>
+          <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-400">
+        <span>© <span id="year">2026</span> Jaime Ulises Paz López · Todos los derechos reservados.</span>
+        <span>WhatsApp: +58 412-1043327 · YouTube: @proyectosacuicultura</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/584121043327?text=Hola%20Jaime%2C%20quisiera%20solicitar%20una%20evaluaci%C3%B3n%20preliminar%20para%20un%20proyecto%20de%20camaronera."
+     target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"
+     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-reef hover:bg-teal-500 text-white shadow-xl shadow-abyss/30 transition-transform hover:scale-105">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline text-sm font-semibold">WhatsApp</span>
+  </a>
+
+  <!-- BOOK DETAIL MODAL -->
+  <div id="book-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-abyss/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl relative">
+      <button id="modal-close" type="button" aria-label="Cerrar detalle" class="absolute top-4 right-4 p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="modal-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-reef/10 text-reef mb-3"></div>
+      <h3 id="modal-title" class="text-xl font-extrabold text-abyss leading-snug mb-2 pr-8"></h3>
+      <p id="modal-author" class="text-xs font-medium text-slate-500 mb-4">Autor: Jaime Ulises Paz López</p>
+      <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+      <div class="rounded-xl bg-mist border border-slate-200 p-4 text-xs space-y-1.5 mb-5">
+        <div><span class="font-semibold text-abyss">Referencia / ISBN-13:</span> <span id="modal-isbn" class="font-mono text-slate-700"></span></div>
+        <div><span class="font-semibold text-abyss">Detalles editoriales:</span> <span id="modal-details" class="text-slate-700"></span></div>
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-marine hover:bg-abyss text-white text-sm font-semibold transition-colors">
+          <i data-lucide="external-link" class="w-4 h-4"></i>
+          <span>Consultar en librería</span>
+        </a>
+        <button id="modal-copy-isbn" type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-abyss text-sm font-semibold transition-colors">
+          <i data-lucide="copy" class="w-4 h-4"></i>
+          <span>Copiar referencia</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-abyss text-white text-xs sm:text-sm font-medium shadow-lg toast-enter"></div>
+
+  <script>
+    const PHASES = [
+      {
+        title: "Fase 1 · Factibilidad y sitio",
+        subtitle: "Validación técnica y topográfica antes de invertir en obra",
+        alignment: "Alta: combina experiencia como topógrafo y especialista en calidad de agua.",
+        items: [
+          "Análisis de mercado objetivo (toneladas/año y talla de cosecha).",
+          "Estudio de suelo, relieve y levantamiento topográfico.",
+          "Calidad y estacionalidad del agua en la fuente de captación.",
+          "Evaluación de riesgos de inundación, respaldo eléctrico y logística de acceso.",
+          "Orientación sobre requisitos preliminares INSOPESCA, MINEC e INTI/ABRAE en Venezuela."
+        ]
+      },
+      {
+        title: "Fase 2 · Selección del sistema",
+        subtitle: "Elección realista de la arquitectura productiva",
+        alignment: "Alta: autor de guías especializadas en camarón vannamei, biofloc y sistemas RAS.",
+        items: [
+          "Comparación técnica entre cultivo extensivo, semiintensivo e intensivo.",
+          "Evaluación de tecnología biofloc o sistemas cerrados de recirculación (RAS).",
+          "Ajuste del sistema al capital disponible, recurso hídrico y capacidad operativa del equipo.",
+          "Enfoque de sostenibilidad rentable: menor consumo de agua dulce y control de efluentes."
+        ]
+      },
+      {
+        title: "Fase 3 · Ingeniería de detalle",
+        subtitle: "Dimensionamiento físico, hidráulico y de equipamiento",
+        alignment: "Alta: ponencia sobre diseño de piscinas en tierra y libro sobre dimensionamiento de aireación.",
+        items: [
+          "Dimensionamiento de estanques/piscinas, diques y compuertas.",
+          "Trazado de canales de suministro y drenaje para prevenir sedimentación.",
+          "Incorporación de reservorios y sedimentadores como barrera de bioseguridad.",
+          "Selección y cálculo de sistemas de aireación y bombeo."
+        ]
+      },
+      {
+        title: "Fase 4 · Obra y operación",
+        subtitle: "Acompañamiento técnico en ejecución y puesta en marcha",
+        alignment: "Media-alta: ofrece supervisión de construcción y asesoría en granjas activas.",
+        items: [
+          "Supervisión técnica de construcción y movimiento de tierras en campo.",
+          "Protocolos de medición de calidad de agua y balance iónico.",
+          "Capacitación del personal operativo en parámetros clave.",
+          "Diagnóstico técnico y optimización en granjas camaroneras en operación."
+        ]
+      }
+    ];
+
+    const BOOKS = [
+      {
+        id: "b1",
+        title: "Diseño de Instalaciones Acuícolas de Camaroneras",
+        category: "Camaronicultura",
+        featured: true,
+        isbn: "9798365468238",
+        focus: "Diseño físico y de infraestructura para granjas camaroneras.",
+        details: "Tapa blanda, 60 págs., Independently Published · Español",
+        url: "https://www.buscalibre.com.co/libro-diseno-de-instalaciones-acuicolas-de-camaroneras/9798365468238/p/60549442"
+      },
+      {
+        id: "b2",
+        title: "Producción de Camarón Vannamei: Guía Integral Para El Productor",
+        category: "Camaronicultura",
+        featured: true,
+        isbn: "9798863707365",
+        focus: "Cultivo comercial integral de camarón blanco Litopenaeus vannamei.",
+        details: "Tapa blanda, 72 págs., octubre de 2023 · Español",
+        url: "https://www.libristo.hu/en/book/produccion-de-camaron-vannamei_51103234"
+      },
+      {
+        id: "b3",
+        title: "Dimensionamiento de sistemas de aireación para la cría de camarón vannamei",
+        category: "Camaronicultura",
+        featured: true,
+        isbn: "Independently Published",
+        focus: "Cálculo y dimensionamiento de sistemas de aireación en camaroneras.",
+        details: "Edición impresa en español · Independently Published",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b4",
+        title: "Alimentación para el engorde del camarón vannamei",
+        category: "Camaronicultura",
+        featured: true,
+        isbn: "9798862193169",
+        focus: "Estrategias prácticas de alimentación durante la fase de engorde.",
+        details: "Tapa blanda, 28 págs., 2023 · Español",
+        url: "https://www.libristo.hu/en/book/alimentacion-para-el-engorde-del-camaron-vannamei_51089931"
+      },
+      {
+        id: "b5",
+        title: "Biofloc una tecnología emergente para la acuicultura sostenible",
+        category: "RAS y Biofloc",
+        featured: false,
+        isbn: "Amazon Digital Services LLC – KDP",
+        focus: "Fundamentos de sistemas biofloc y sostenibilidad hídrica acuícola.",
+        details: "Edición en español · Amazon KDP",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b6",
+        title: "Introducción a los sistemas de recirculación cerrado",
+        category: "RAS y Biofloc",
+        featured: false,
+        isbn: "9798861321273",
+        focus: "Fundamentos de sistemas RAS con tratamiento integrado de agua.",
+        details: "Tapa blanda · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b7",
+        title: "Acuicultura comercial: Cómo iniciar y administrar un negocio de acuicultura",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798863257761",
+        focus: "Gestión técnica y viabilidad operativa de negocios acuícolas.",
+        details: "Tapa blanda, octubre de 2023 · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b8",
+        title: "Acuicultura: Una guía completa para el cultivo de peces, mariscos y otros animales acuáticos",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798863260709",
+        focus: "Visión general multiespecie de la acuicultura comercial.",
+        details: "Tapa blanda · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b9",
+        title: "Acuicultura para principiantes: Todo lo que necesita saber para comenzar",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798863263663",
+        focus: "Introducción práctica al sector acuícola y sus etapas base.",
+        details: "Tapa blanda · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b10",
+        title: "Acuacultura: desafíos y oportunidades",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798861416924",
+        focus: "Retos técnicos y oportunidades comerciales en la industria acuícola.",
+        details: "Tapa blanda · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b11",
+        title: "La tilapia: una guía completa para su producción",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798863773865",
+        focus: "Producción comercial y manejo técnico de tilapia.",
+        details: "Tapa blanda · Español",
+        url: "https://www.abebooks.com/book-search/author/jaime-ulises-paz-lopez/"
+      },
+      {
+        id: "b12",
+        title: "Introducción a la cría de peces en jaulas flotantes",
+        category: "Acuicultura General y Peces",
+        featured: false,
+        isbn: "9798863776583",
+        focus: "Sistemas de cultivo piscícola en estructuras de jaulas flotantes.",
+        details: "Tapa blanda · Independently Published",
+        url: "https://www.bookdelivery.com/eg-en/book-introduccion-a-la-cria-de-peces-en-jaulas-flotantes/9798863776583/p/61510655"
+      }
+    ];
+
+    const VIDEOS = [
+      {
+        title: "Balance Iónico: Cálculo con valores reales",
+        meta: "Tutorial técnico · 800 visualizaciones documentadas",
+        url: "https://www.youtube.com/watch?v=zUuPBd-J1CQ"
+      },
+      {
+        title: "Cómo hacer las mediciones de campo",
+        meta: "Guía práctica de calidad de agua · 177 visualizaciones",
+        url: "https://www.youtube.com/watch?v=3h-nqwwpFu0"
+      },
+      {
+        title: "Video Tutorial Personalizado: Balance Iónico",
+        meta: "Aplicación de cálculo iónico · 129 visual
